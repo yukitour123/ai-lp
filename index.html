@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIプログラミング学習コミュニティ</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f8f0;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background: #fff;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #2c3e50;
+        }
+        header p {
+            font-size: 1.2em;
+            color: #555;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #2E8B57; /* Main Green */
+            color: #fff;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            font-size: 1.2em;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #25794A;
+        }
+        section {
+            background: #fff;
+            margin: 20px 0;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+            border-bottom: 2px solid #2E8B57;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        ul {
+            list-style-type: '✅ ';
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .steps ol {
+            list-style-type: none;
+            counter-reset: step-counter;
+            padding: 0;
+        }
+        .steps li {
+            counter-increment: step-counter;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+        .steps li::before {
+            content: counter(step-counter);
+            background: #2E8B57;
+            color: #fff;
+            font-weight: bold;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            display: inline-block;
+            text-align: center;
+            line-height: 30px;
+            margin-right: 15px;
+        }
+        .final-cta {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            font-size: 0.9em;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <img src="ai_community_icon.svg" alt="AIコミュニティ アイコン" class="header-image">
+            <h1>AIプログラミングの世界へ、仲間と共に。</h1>
+            <p>初心者から経験者まで、誰もが学び合えるコミュニティで、<br>最新のAI技術をあなたの手に。</p>
+            <a href="#" class="cta-button">Discordでコミュニティに参加！</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>私たちのコミュニティについて</h2>
+            <p>
+                このコミュニティは、AIプログラミングに興味があるすべての人のための場所です。
+                変化の速いAIの世界では、一人で学び続けるのは大変です。ここでは、同じ目標を持つ仲間と情報を交換したり、疑問を解決したり、時には協力してプロジェクトに取り組むことができます。
+            </p>
+        </section>
+
+        <section id="merits">
+            <h2>このコミュニティで得られること</h2>
+            <ul>
+                <li>最新の論文や技術トレンドに関する情報交換</li>
+                <li>経験豊富なメンターや仲間からのコードレビュー</li>
+                <li>分からないことを気軽に質問できるQ&Aチャンネル</li>
+                <li>チームを組んで開発するプロジェクト参加の機会</li>
+                <li>定期的なオンライン勉強会やもくもく会</li>
+            </ul>
+        </section>
+
+        <section id="join" class="steps">
+            <h2>参加は簡単3ステップ</h2>
+            <ol>
+                <li>下の「Discordでコミュニティに参加！」ボタンをクリック。</li>
+                <li>Discordに参加し、簡単なルールを確認。</li>
+                <li>自己紹介チャンネルで、あなたの興味や目標を教えてください！</li>
+            </ol>
+        </section>
+
+        <section class="final-cta">
+            <h2>さあ、あなたもAI学習の旅を始めよう</h2>
+            <p>未来を創るスキルを、最高の仲間たちと一緒に身につけませんか？</p>
+            <a href="#" class="cta-button">今すぐ無料で参加する</a>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 AIプログラミング学習コミュニティ. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
